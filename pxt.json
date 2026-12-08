@@ -6,7 +6,7 @@
     "dependencies": {
         "core": "*",
         "neopixel": "github:kittenbot/pxt-neopixel",
-        "SensorPlus": "github:kittenbothk/pxt-moduleplus",
+        "SensorPlus": "github:kittenbothk/pxt-moduleplus#master",
         "microphone": "*"
     },
     "files": [
@@ -20,7 +20,7 @@
     ],
     "public": true,
     "targetVersions": {
-        "target": "8.0.13",
+        "target": "9.0.12",
         "targetId": "microbit"
     },
     "supportedTargets": [
